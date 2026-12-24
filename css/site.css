@@ -340,3 +340,18 @@ html.page-fade.leaving main, html.page-fade.leaving .foot { animation: page-out 
     animation: none !important; transition: none !important;
   }
 }
+
+/* Purr 3D page: a studio photo on the stage, coats and postcards. */
+.stage-3d img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.coats, .album { padding-block: 8px 40px; }
+.coat-row { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; }
+.coat, .postcard { margin: 0; }
+.coat img { width: 100%; border-radius: 22px; }
+.coat figcaption { margin-top: 6px; text-align: center; font-size: 0.92rem; font-weight: 700; color: var(--ink-soft); }
+.album .lead { margin-top: 10px; max-width: 62ch; color: var(--ink-soft); }
+.postcards { margin-top: 20px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+@media (min-width: 720px) { .postcards { grid-template-columns: repeat(3, 1fr); } }
+.postcard { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 8px 8px 14px; box-shadow: var(--shadow); }
+.postcard img { width: 100%; border-radius: 18px; }
+.postcard figcaption { display: grid; gap: 2px; padding: 10px 6px 0; text-align: center; line-height: 1.35; }
+.postcard figcaption span { font-size: 0.88rem; color: var(--ink-soft); }
