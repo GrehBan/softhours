@@ -355,3 +355,7 @@ html.page-fade.leaving main, html.page-fade.leaving .foot { animation: page-out 
 .postcard img { width: 100%; border-radius: 18px; }
 .postcard figcaption { display: grid; gap: 2px; padding: 10px 6px 0; text-align: center; line-height: 1.35; }
 .postcard figcaption span { font-size: 0.88rem; color: var(--ink-soft); }
+/* The 3D cat fills the game card's stage. */
+.art-3d img { left: 0; bottom: 0; width: 100%; height: 100%; object-fit: cover; transform: none; }
+.card:hover .art-3d img { transform: scale(1.03); }
+.art-3d:active img { transform: scale(0.98); }
