@@ -348,7 +348,7 @@ html.page-fade.leaving main, html.page-fade.leaving .foot { animation: page-out 
 .coat, .postcard { margin: 0; }
 .coat img { width: 100%; border-radius: 22px; }
 .coat figcaption { margin-top: 6px; text-align: center; font-size: 0.92rem; font-weight: 700; color: var(--ink-soft); }
-.album .lead { margin-top: 10px; max-width: 62ch; color: var(--ink-soft); }
+.play .lead, .album .lead { margin-top: 10px; max-width: 62ch; color: var(--ink-soft); }
 .postcards { margin-top: 20px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 @media (min-width: 720px) { .postcards { grid-template-columns: repeat(3, 1fr); } }
 .postcard { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 8px 8px 14px; box-shadow: var(--shadow); }
