@@ -88,4 +88,20 @@
     <lastmod>2026-10-24</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://softhours.cloud/en/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://softhours.cloud/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://softhours.cloud/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://softhours.cloud/en/terms/"/>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://softhours.cloud/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://softhours.cloud/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://softhours.cloud/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://softhours.cloud/en/terms/"/>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>
